@@ -65,11 +65,11 @@ The dashboard provides insights into smoking status, age groups, diagnosed organ
 - `Documentation/` – Project documentation.
 ## Dashboard Screenshots
 ### Health Overview
-![Health Overview](Screenshots/Health_Overview.png)
+![Health Overview](Health_Overview.png)
 ### Smoking Patterns
-![Smoking Patterns](Screenshots/Smoking_Patterns.png)
+![Smoking Patterns](Smoking_Patterns.png)
 ### Health Impact Analysis
-![Health Impact Analysis](Screenshots/Health_Impact_Analysis.png)
+![Health Impact Analysis](Health_Impact_Analysis.png)
 ## Conclusion
 This project demonstrates the use of Power BI for healthcare data analysis, interactive reporting, KPI tracking, and visual exploration of smoking patterns and health indicators.
 ## Author
